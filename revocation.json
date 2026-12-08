@@ -1,9 +1,11 @@
 {
   "payload": {
-    "revoked": [],
+    "revoked": [
+      "JLIC-20261208-DCD9"
+    ],
     "server_date": "2026-12-08",
-    "updated": "2026-12-08T05:14:13Z",
+    "updated": "2026-12-08T05:41:13Z",
     "format": 1
   },
-  "signature": "47I3tL9mGBwLXoFFPlZBzAszHGZ7DJ1PpmlpQ3CXBiuVxXgFOXv2uYvMRUQiCqllRgOXglhzNjpGMOjABJgLBQ=="
+  "signature": "cXRA2VvwJM9VSyoNBrcRRYAPL9U3xyQVT3hB8LES95abhRVgGM3s9h5Dg/5HTxWfxLRkbGeZ7R9u7rlPgE6bDQ=="
 }
